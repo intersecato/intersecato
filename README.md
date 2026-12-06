@@ -108,15 +108,15 @@ hobbies: ["Flight Simulators", "Gaming", "Tech & Innovation"]
 ### 📊 Coding Metrics & Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-780%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-786%20hrs%208%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-16.95%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-16.96%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 652.1 kB Used in GitHub's Storage 
  > 
-> 🏆 12,313 Contributions in the Year 2026
+> 🏆 12,385 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -127,10 +127,10 @@ hobbies: ["Flight Simulators", "Gaming", "Tech & Innovation"]
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                4774 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
-🌆 Daytime                12235 commits       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
-🌃 Evening                7619 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
-🌙 Night                  26020 commits       █████████████░░░░░░░░░░░░   51.37 % 
+🌞 Morning                4779 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
+🌆 Daytime                12248 commits       ██████░░░░░░░░░░░░░░░░░░░   24.15 % 
+🌃 Evening                7633 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+🌙 Night                  26054 commits       █████████████░░░░░░░░░░░░   51.37 % 
 ```
 
 
@@ -140,22 +140,22 @@ hobbies: ["Flight Simulators", "Gaming", "Tech & Innovation"]
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Other                    7 hrs 6 mins        █████████░░░░░░░░░░░░░░░░   37.95 % 
-TypeScript               3 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
-Java                     2 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
-Image (png)              53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
-JSON                     46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
+Other                    7 hrs 35 mins       ████████░░░░░░░░░░░░░░░░░   31.58 % 
+Java                     4 hrs 22 mins       █████░░░░░░░░░░░░░░░░░░░░   18.17 % 
+TypeScript               3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
+Image (png)              2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
+JSON                     1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
 
 🐱‍💻 Projects: 
-website                  5 hrs 12 mins       ███████░░░░░░░░░░░░░░░░░░   27.77 % 
-Pedro                    2 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
-Atlantis                 2 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
-vaultwarden              50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
-wrapped-module           48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+website                  5 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   23.97 % 
+Atlantis                 2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Unknown Project          1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
+Pedro                    1 hr 24 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
+configs                  1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
 ```
 
 
- Last Updated on 05/12/2026 20:32:18 UTC
+ Last Updated on 06/12/2026 20:34:08 UTC
 <!--END_SECTION:waka-->
 
 <!--START_SECTION:wakasimple-->
