@@ -96,11 +96,11 @@ hobbies: ["Flight Simulators", "Gaming", "Tech & Innovation"]
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#195](https://github.com/marcimastro98/Xenon/pull/195#issuecomment-7654070582) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-2. 🎉 Merged PR [#194](https://github.com/marcimastro98/Xenon/pull/194) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-3. 💪 Opened PR [#195](https://github.com/marcimastro98/Xenon/pull/195) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-4. 💪 Opened PR [#194](https://github.com/marcimastro98/Xenon/pull/194) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-5. 🎉 Merged PR [#192](https://github.com/marcimastro98/Xenon/pull/192) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
+1. ℹ️ Labeled issue [#965](https://github.com/henkelmax/simple-voice-chat/issues/965) in [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat)
+2. ❗ Opened issue [#965](https://github.com/henkelmax/simple-voice-chat/issues/965) in [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat)
+3. ℹ️ Assigned issue [#965](https://github.com/henkelmax/simple-voice-chat/issues/965) in [henkelmax/simple-voice-chat](https://github.com/henkelmax/simple-voice-chat)
+4. 🗣 Commented on [#195](https://github.com/marcimastro98/Xenon/pull/195#issuecomment-7654070582) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
+5. 🎉 Merged PR [#194](https://github.com/marcimastro98/Xenon/pull/194) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
 <!--END_SECTION:activity-->
 
 ---
