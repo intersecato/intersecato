@@ -96,11 +96,11 @@ hobbies: ["Flight Simulators", "Gaming", "Tech & Innovation"]
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#200](https://github.com/marcimastro98/Xenon/pull/200) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-2. 🎉 Merged PR [#199](https://github.com/marcimastro98/Xenon/pull/199) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-3. 💪 Opened PR [#200](https://github.com/marcimastro98/Xenon/pull/200) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-4. 💪 Opened PR [#199](https://github.com/marcimastro98/Xenon/pull/199) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
-5. 🎉 Merged PR [#195](https://github.com/marcimastro98/Xenon/pull/195) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
+1. 🎉 Merged PR [#387](https://github.com/FancyInnovations/FancyPlugins/pull/387) in [FancyInnovations/FancyPlugins](https://github.com/FancyInnovations/FancyPlugins)
+2. 🎉 Merged PR [#200](https://github.com/marcimastro98/Xenon/pull/200) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
+3. 🎉 Merged PR [#199](https://github.com/marcimastro98/Xenon/pull/199) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
+4. 💪 Opened PR [#200](https://github.com/marcimastro98/Xenon/pull/200) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
+5. 💪 Opened PR [#199](https://github.com/marcimastro98/Xenon/pull/199) in [marcimastro98/Xenon](https://github.com/marcimastro98/Xenon)
 <!--END_SECTION:activity-->
 
 ---
